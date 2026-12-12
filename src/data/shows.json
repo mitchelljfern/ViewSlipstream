@@ -1,8 +1,244 @@
 [
  {
+  "slug": "michael",
+  "title": "Michael",
+  "series": "Academy Award-Contender Series",
+  "kind": "streaming",
+  "startsAt": "2026-12-10T19:00:00-08:00",
+  "endsAt": "2026-12-16T23:59:00-08:00",
+  "venue": null,
+  "about": [
+   "MICHAEL explores the making of the artist behind the superstar, following Michael Jackson from child prodigy under his father’s relentless direction to the heights of stardom, as he becomes a global cultural force that changes music forever.",
+   "The screening will be followed by a conversation with producer Graham King; director Antoine Fuqua; stars Juliano Krue Valdi, Nia Long, Colman Domingo, and Jaafar Jackson."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with producer Graham King; director Antoine Fuqua; stars Juliano Krue Valdi, Nia Long, Colman Domingo, and Jaafar Jackson.",
+  "trailerYoutubeId": "3zOLzsbOleM",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-background.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-logo.png",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 1
+ },
+ {
+  "slug": "project-hail-mary-virtual",
+  "title": "Project Hail Mary: Virtual Screening",
+  "series": "Academy Award-Contender Series",
+  "kind": "streaming",
+  "startsAt": "2026-12-15T19:00:00-08:00",
+  "endsAt": "2026-12-21T23:59:00-08:00",
+  "venue": null,
+  "about": [
+   "Science teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.",
+   "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller.",
+  "trailerYoutubeId": "Q2UjkMU_ZWQ",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-cover.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-poster-virtual.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-white-logo.webp",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 1
+ },
+ {
+  "slug": "short-film-showcase-4",
+  "title": "Short Film Showcase",
+  "series": "Academy Award-Contender Series",
+  "kind": "streaming",
+  "startsAt": "2026-12-03T19:00:00-08:00",
+  "endsAt": "2027-01-15T23:59:00-08:00",
+  "venue": null,
+  "about": [
+   "Serenity: Zoey, a funeral home employee, must put her own personal struggles aside to help Katherine, a grieving woman who just lost her daughter. Followed by a conversation with director, writer, producer Frank Tremblay; producer David-Alexandre Coiteux; and executive producer Barry Sonnenfeld.",
+   "The View: In 1980s Sweden, an immigrant boy drifts through 8-bit glow, dreams of possibility, and a secret friendship as he searches for identity and love. A winding journey through belonging, pressure, and the fragile places where acceptance lives. Followed by a conversation with writer, director, producer Alli Sadegiani.",
+   "Epic Yarn: Pushed too far by two spoiled children, a gentle lamb finally stands up for herself, launching an unexpected adventure filled with danger, hard lessons, and the true meaning of forgiveness. Followed by a conversation with director Andrew Gordon and producer Cappy McGarr.",
+   "Boomerang Atomic: In 1960, in the heart of the Sahara Desert, France detonated its first atomic bomb in Reggane (Algeria), forever altering the land and its people. To this day, populations and the environment continue to suffer the consequences in total silence. Followed by a conversation with director Rachid Bouchareb.",
+   "Stalin Boys: Four middle school boys in a Texas border town have developed an unusual obsession: Joseph Stalin. As the boys write and rehearse their play about Stalin for the Texas State History Fair, they are forced to confront their own relationship with power and control. Followed by a conversation with co-directors Ora DeKornfeld and Bianca Giaever.",
+   "Living with a Visionary: After 50 years of marriage, John must care for his wife while learning to live alongside her vivid hallucinations. Followed by a conversation with director, writer, animator, producer Stephen P. Neary and producer Mireia Vilanova.",
+   "La Retaguardia (The Ones Who Stay): Four young Cuban artists choose to stay in Cuba amid the country’s largest migration crisis. LA RETAGUARDIA (THE ONES WHO STAY) offers an intimate portrait of those who stay behind, watch their loved ones leave, and continue shaping the identity of a generation they fear is fading away. Followed by a conversation with co-director, director of photography, co-editor Olivier Côté; producer, co-director Jean-François Bouchard.",
+   "Son: A mother sees her homeless son’s graffiti tags wherever she goes. She interprets his tags as signals to her and wants to respond. She starts writing “SON” under his tags. One day, she suddenly gets a reply. Under “SON” it now says, “Hello, mom.” Followed by a conversation with director Leona Cauklija.",
+   "Listen: As his mother slips away into dementia, an Alaskan sound recordist listens for what remains. Followed by a conversation with director Taliesin Black-Brown and film subject Hank Lentfer.",
+   "The Tuners: In the shadows of one of the world’s most prestigious piano contests, the piano tuners are battling through their own competition. Followed by a conversation with director Paweł Chorzępa and producer Joanna Chorzępa.",
+   "The Revolution Against Death: Joshua Oppenheimer documents Americans who believe death can be defeated through supplements, conferences, and questionable medical practices. His stark cinematography reveals how technology becomes a deceptive promise for the vulnerable. Followed by a conversation with director Joshua Oppenheimer and actor Jeff Bridges.",
+   "Fire Lily: On a tense night, amid global pandemic, riots and wildfires, Black dancer LeRoi is wrongfully detained by Officer Paulie. Their collision becomes a threshold and, as asphalt turns into ancestral ash, poetry and dance swirl into a vision: a glimpse of shared humanity. Followed by a conversation with writer, director Phil Dunn.",
+   "Getar Hero: A lone cowboy arrives at a crowded train platform in Bombay only to find his guitar and wallet gone. With his livelihood in jeopardy, he navigates the neon streets of a maximum city that waits for no one, bargaining, scrambling, and trading away even his dignity. Chance encounters reveal the stakes behind his journey, coming to a head with an electrifying performance that could decide it all. Followed by a conversation with director, writer Teddy Stern and producer, writer Sneha Mehta.",
+   "Mon Taxi: This 8-minute contender for Best Documentary Short began as a way for Moroccan filmmaker Meriem Sakrouhi to keep talking to her dad. She never imagined sharing it. For years, she called him every day, and after he died, she still wanted to call him. So one day, she did. The voicemails she left him became Mon Taxi. Charlie Tyrell (My Dead Dad’s Porno Tapes, The AI Doc: Or How I Became an Apocaloptimist) has come on board as Executive Producer. Followed by a conversation with director, producer, editor Meriem Sakrouhi.",
+   "A Wolf in the Suburbs: Welcome to Mississauga, Ontario, where lawns are clipped, neighbors are watchful and no blade of grass dares misbehave. Except at Wolf Ruck’s place. His lawn grows wild, and so does the trouble. Followed by a conversation with writer, director Amélie Hardy and film subject Wolf Ruck.",
+   "Something Pointless: When an elderly man’s creative endeavour is spotted by a troubled young boy, what starts off as wordless curiosity draws him closer and he begins to understand how even the most seemingly pointless acts can leave behind something lasting. Followed by a conversation with director Asa Bailey, and producer, co-screenwriter David Cormican."
+  ],
+  "conversationLine": null,
+  "trailerYoutubeId": null,
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2022/01/cinema-scaled.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/short-films-poster.jpg",
+  "posterRatio": 0.676,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": null,
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 1
+ },
+ {
+  "slug": "project-hail-mary",
+  "title": "Project Hail Mary",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2026-12-07T19:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "Culver Theater",
+   "address": "9500 Culver Blvd, Culver City, CA 90232"
+  },
+  "about": [
+   "Science teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.",
+   "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller.",
+  "trailerYoutubeId": "Q2UjkMU_ZWQ",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-cover.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-poster-in-person.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-white-logo.webp",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
+  "slug": "once-upon-a-time-in-harlem",
+  "title": "Once Upon a Time in Harlem",
+  "series": "Academy Award-Contender Series",
+  "kind": "streaming",
+  "startsAt": "2026-12-03T19:00:00-08:00",
+  "endsAt": "2026-12-09T23:59:00-08:00",
+  "venue": null,
+  "about": [
+   "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance. For four hours, this extraordinary group, many of whom had not seen each other in fifty years, reminisced, critiqued, argued, laughed and drank while wrestling with their place in a rapidly shifting cultural landscape. Shot on 16mm film, newly restored and now directed by Greaves’ son David, this landmark film is at once a self-exploration and an inquiry into the heart of the critical mass of energy called the Harlem Renaissance. William Greaves’ intent was not only to document these artists and intellectuals as they spoke about their lives and work but also to plumb the meaning of the extraordinary creative period in which they lived to help us better understand how culture has been passed on from one generation to another and the role that the artist plays in keeping it alive.",
+   "The screening will be followed by a conversation with director David Greaves.",
+   "ONCE UPON A TIME IN HARLEM is the only film this year to screen at the Sundance, Cannes, Telluride, Toronto and New York Film Festivals. The film also won 3 Critics Choice Documentary Awards including Best First Documentary Feature for director David Greaves, as well as the 2026 Library of Congress Lavine / Ken Burns Film Prize and the Maysles Film Center Albie Award in Harlem."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with director David Greaves.",
+  "trailerYoutubeId": "ESnX3LQbCVI",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/outih-background.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/once-upon-time-in-harlem-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/11/Title-Treatment.png",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 1
+ },
+ {
+  "slug": "being-heumann",
+  "title": "Being Heumann",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2026-12-01T18:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "AMC Century City 15",
+   "address": "10250 Santa Monica Blvd, Los Angeles, CA 90067"
+  },
+  "about": [
+   "They wouldn’t take Judy Heumann’s phone calls, so she took their building. In 1977, a young disabled woman (Ruth Madeley) and a scrappy coalition of outsiders decide they’ve had enough. What begins as one impulsive act becomes the longest occupation of a federal building in American history, as hundreds spontaneously seize government offices and refuse to leave until the bureaucrat in their way (Mark Ruffalo) takes action. Bringing rebellion in all its forms to the hallowed halls, a movement’s accidental leaders struggle to find their path forward where none has ever been paved for them. Directed by Academy Award winner Siân Heder (“CODA”) and based on true events, “Being Heumann” is the revolutionary, irreverent and deeply human story of the least likely people trying to pull off the impossible and change the lives of millions.",
+   "The screening will be followed by a conversation with editor Geraud Brisson and composer Francesco Le Metre."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with editor Geraud Brisson and composer Francesco Le Metre.",
+  "trailerYoutubeId": "CQp2pUXLvJk",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/Being_Heumann_Photo_0103.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/being-heumann-poster.jpg",
+  "posterRatio": 0.675,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/11/Being_Huemann_Title-scaled.png",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
+  "slug": "bunker",
+  "title": "Bunker",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2026-11-16T12:30:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "Creative Artists Agency",
+   "address": "2000 Avenue of the Stars, Los Angeles, CA 90067"
+  },
+  "about": [
+   "Miguel, a successful London architect, considers a prestigious offer to build a survivalist bunker for a tech billionaire. This project causes his wife, Sofia, to question their relationship of 17 years as they are drawn deeper into a life of extreme wealth, paranoia, and fear. The intrusion of an unsettling neighbor becomes yet another source of anxiety. Bunker is a psychological thriller that examines the emotional and moral challenges faced by a couple in an increasingly uncertain world.",
+   "The screening will be followed by a conversation with star Penelope Cruz and director Florian Zeller.",
+   "Pre-reception at 12pm. Screening at 12:30pm."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with star Penelope Cruz and director Florian Zeller.",
+  "trailerYoutubeId": "fdkwGvMB5zQ",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/bunker-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/11/bunker-logo-white.png",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
+  "slug": "your-mother-your-mother-your-mother",
+  "title": "Your Mother Your Mother Your Mother",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2026-11-16T19:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "Pacific Design Center, Silver Screen Theater",
+   "address": "8687 Melrose Ave, West Hollywood, CA 90069"
+  },
+  "about": [
+   "A devout hitman embarks on a desperate journey to protect his children after the loss of his wife. In his efforts to provide for his family, he is exposed to physical and spiritual dangers and must grapple with the forces threatening to unravel his beliefs.",
+   "The screening will be followed by a conversation with director, writer, producer Bassam Tariq; stars Mahershala Ali, John Cho and Abubakr Ali; and composer, songwriter Ryan Lott (Son Lux)."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with director, writer, producer Bassam Tariq; stars Mahershala Ali, John Cho and Abubakr Ali; and composer, songwriter Ryan Lott (Son Lux).",
+  "trailerYoutubeId": "uEcoV-ngH38",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/bg.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/your-motherx3-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/11/ezgif-342e0a0898415804.png",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
   "slug": "elsinore",
   "title": "Elsinore",
-  "series": "November Screenings",
+  "series": "Academy Award-Contender Series",
   "kind": "in-person",
   "startsAt": "2026-11-18T19:00:00-08:00",
   "endsAt": null,
@@ -33,7 +269,7 @@
  {
   "slug": "bitter-christmas",
   "title": "Bitter Christmas",
-  "series": "November Screenings",
+  "series": "Academy Award-Contender Series",
   "kind": "in-person",
   "startsAt": "2026-11-10T19:00:00-08:00",
   "endsAt": null,
@@ -49,8 +285,8 @@
   "conversationLine": null,
   "trailerYoutubeId": "YTe1-7MVTmg",
   "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/BitterChritsmas-cover.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/bitter-christmas.jpg",
-  "posterRatio": 1.778,
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/bitter-christmas-poster.jpg",
+  "posterRatio": 0.677,
   "partner": {
    "name": "LACMA",
    "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
@@ -75,8 +311,8 @@
   "conversationLine": "The screening will be followed by a conversation with co-directors Mehrdad Oskouei and Soraya Akhlaghi.",
   "trailerYoutubeId": "WoJX5YfMazA",
   "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/10/csm_A_fox_under_a_pink_moon-_518c2f01b3.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/10/a-fox-under-a-pink-moon-horizontal-poster.jpg",
-  "posterRatio": 2.5,
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/a-fox-under-pink-moon-poster.jpg",
+  "posterRatio": 0.677,
   "partner": {
    "name": "LACMA",
    "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
