@@ -179,7 +179,7 @@ export default function ShowView({ show: built, conversation: builtConversation,
           {show.heroImage ? <div className="hero-bg"><img src={show.heroImage} alt="" /></div> : null}
           <div className="wrap show-hero">
             <div className="stack g16">
-              {show.partner ? <img src={show.partner.logo} alt={`Presented with ${show.partner.name}`} style={{ height: 34, width: "auto", alignSelf: "flex-start", opacity: 0.95 }} /> : null}
+              {show.partner?.logo ? <img src={show.partner.logo} alt={`Presented with ${show.partner.name}`} style={{ height: 34, width: "auto", alignSelf: "flex-start", opacity: 0.95 }} /> : null}
               {chips}
               <h1 className="h1">{show.title}</h1>
               {facts}
