@@ -87,7 +87,7 @@ export const moreInSeries = (show: Show, n = 5): Show[] =>
 
 /** Swap in live shows and home rows from Supabase (browser only). Past pages keep using the snapshot. */
 export function applyLive(live: { shows: Show[]; groups: { title: string; slugs: string[] }[] }) {
-  // The Client Hub can't set title art or a partner logo yet, so a live show
+  // The Client Hub can't set title art, a partner logo or short film posters yet, so a live show
   // keeps the ones its snapshot entry has.
   const snap = new Map(shows.map((s) => [s.slug, s]));
   if (live.shows.length) shows = live.shows.map((s) => {
@@ -96,6 +96,7 @@ export function applyLive(live: { shows: Show[]; groups: { title: string; slugs:
     return {
       ...s,
       titleArt: s.titleArt ?? old.titleArt,
+      shortPosters: old.shortPosters,
       partner: s.partner && !s.partner.logo ? (old.partner?.logo ? { ...s.partner, logo: old.partner.logo } : null) : s.partner,
     };
   });

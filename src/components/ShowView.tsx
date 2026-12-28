@@ -23,6 +23,16 @@ const KIND_LABEL: Record<Show["kind"], string> = { streaming: "Streaming", "in-p
 /** Review build only: a stand-in password. The real one comes from the show record. */
 const samplePassword = (s: Show) => `${s.slug.split("-").find((w) => w.length > 3)?.toUpperCase() ?? "SHOW"}-${(s.startsAt ?? "2026").slice(0, 4)}`;
 
+const SHORTLISTED = / [^.]+ has been Academy Award shortlisted\.$/;
+
+/** The films in a short film program: About lines written "Title: text" that have a poster. */
+const shortFilms = (s: Show) => s.about.flatMap((line) => {
+  const title = Object.keys(s.shortPosters ?? {}).find((t) => line.startsWith(`${t}: `));
+  if (!title) return [];
+  const [text, talk] = line.slice(title.length + 2).replace(SHORTLISTED, "").split(/ (?=Followed by a conversation)/);
+  return [{ line, title, text, talk, poster: s.shortPosters![title], shortlisted: SHORTLISTED.test(line) }];
+});
+
 export default function ShowView({ show: built, conversation: builtConversation, more: builtMore }: { show: Show; conversation?: Conversation; more: Show[] }) {
   const ctx = usePreview();
   // Built pages carry the show as it was at build time. Once Slipstream's live
@@ -61,7 +71,8 @@ export default function ShowView({ show: built, conversation: builtConversation,
   const pw = LIVE ? (room?.ok ? room.accessCode ?? "" : "") : samplePassword(show);
   const left = show.endsAt ? countdown(show.endsAt, ctx.now) : null;
   // The conversation line already sits in the facts card; don't repeat it in About.
-  const aboutAll = show.about.filter((p) => p !== show.conversationLine);
+  const shorts = shortFilms(show);
+  const aboutAll = show.about.filter((p) => p !== show.conversationLine && !shorts.some((f) => f.line === p));
   const about = readMore ? aboutAll : aboutAll.slice(0, 2);
 
   const chips = (
@@ -208,6 +219,25 @@ export default function ShowView({ show: built, conversation: builtConversation,
               <h2 id="about-h" className="h2">About the Show</h2>
               <div className="prose stack g12">{about.map((p, i) => <p key={i} className={i ? "muted" : undefined}>{p}</p>)}</div>
               {aboutAll.length > 2 ? <button className="btn btn-glass btn-sm" style={{ alignSelf: "flex-start" }} onClick={() => setReadMore((v) => !v)}>{readMore ? "Show Less" : "Read More"}</button> : null}
+            </section>
+          ) : null}
+
+          {shorts.length ? (
+            <section className="stack g16" aria-labelledby="shorts-h">
+              <h2 id="shorts-h" className="h2">The Short Films</h2>
+              <div className="shorts-grid">
+                {shorts.map((f) => (
+                  <article key={f.title} className="card short-film">
+                    <img src={f.poster} alt={`${f.title} poster`} loading="lazy" decoding="async" />
+                    <div className="stack g8">
+                      <h3 className="h3">{f.title}</h3>
+                      {f.shortlisted ? <span className="chip chip-blue" style={{ alignSelf: "flex-start" }}>Academy Award shortlisted</span> : null}
+                      <p className="small">{f.text}</p>
+                      {f.talk ? <p className="muted small">{f.talk}</p> : null}
+                    </div>
+                  </article>
+                ))}
+              </div>
             </section>
           ) : null}
 

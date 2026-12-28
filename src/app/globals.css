@@ -409,6 +409,12 @@ a.list-row:hover { color: var(--text); background: rgba(var(--fg-rgb), 0.03); }
 
 @media (prefers-reduced-motion: reduce) { .feature-panel { animation: none; } }
 
+/* Short film programs: one card per film, poster beside the text. */
+.shorts-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr)); }
+.short-film { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 14px; align-items: start; }
+.short-film img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; }
+@media (max-width: 639px) { .short-film .chip { font-size: 10px; letter-spacing: 0.02em; padding-inline: 8px; } }
+@media (min-width: 640px) { .short-film { grid-template-columns: 150px minmax(0, 1fr); } }
 .auto-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
 
 /* Big monitors: scale type up a touch so the page doesn't feel tiny at 2560px */
