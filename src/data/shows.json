@@ -1,29 +1,33 @@
 [
  {
-  "slug": "michael",
-  "title": "Michael",
+  "slug": "dune-part-three",
+  "title": "Dune: Part Three",
   "series": "Academy Award-Contender Series",
-  "kind": "streaming",
-  "startsAt": "2026-12-10T19:00:00-08:00",
-  "endsAt": "2026-12-16T23:59:00-08:00",
-  "venue": null,
+  "kind": "in-person",
+  "startsAt": "2027-01-08T19:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "IMAX",
+   "address": "12582 Millennium Dr, Los Angeles, CA 90094"
+  },
   "about": [
-   "MICHAEL explores the making of the artist behind the superstar, following Michael Jackson from child prodigy under his father’s relentless direction to the heights of stardom, as he becomes a global cultural force that changes music forever.",
-   "The screening will be followed by a conversation with producer Graham King; director Antoine Fuqua; stars Juliano Krue Valdi, Nia Long, Colman Domingo, and Jaafar Jackson."
+   "In the trilogy’s conclusion, Paul Atreides, nearly two decades into his reign as Emperor, faces the consequences of his rule as old allies return and new enemies emerge. Navigating a web of betrayal, he seeks redemption while grappling with the true cost of power, including the fate of Chani.",
+   "In IMAX!",
+   "The screening will be followed by a conversation with cinematographer Linus Sandgren."
   ],
-  "conversationLine": "The screening will be followed by a conversation with producer Graham King; director Antoine Fuqua; stars Juliano Krue Valdi, Nia Long, Colman Domingo, and Jaafar Jackson.",
-  "trailerYoutubeId": "3zOLzsbOleM",
-  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-background.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-poster.jpg",
+  "conversationLine": "The screening will be followed by a conversation with cinematographer Linus Sandgren.",
+  "trailerYoutubeId": "uJqaGLmZpGo",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/dune-3-background.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/dune-3-poster-1.jpg",
   "posterRatio": 0.677,
   "partner": {
    "name": "LACMA",
    "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
   },
-  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-logo.png",
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/dune_part_3_logo_png_hd_2027_by_mrandrew7w7_dk47e08-fullview-e1797677906373.png",
   "atCapacity": false,
   "conversationId": null,
-  "maxSeats": 1
+  "maxSeats": 2
  },
  {
   "slug": "project-hail-mary-virtual",
@@ -52,6 +56,32 @@
   "maxSeats": 1
  },
  {
+  "slug": "michael",
+  "title": "Michael",
+  "series": "Academy Award-Contender Series",
+  "kind": "streaming",
+  "startsAt": "2026-12-10T19:00:00-08:00",
+  "endsAt": "2026-12-16T23:59:00-08:00",
+  "venue": null,
+  "about": [
+   "MICHAEL explores the making of the artist behind the superstar, following Michael Jackson from child prodigy under his father’s relentless direction to the heights of stardom, as he becomes a global cultural force that changes music forever.",
+   "The screening will be followed by a conversation with producer Graham King; director Antoine Fuqua; stars Juliano Krue Valdi, Nia Long, Colman Domingo, and Jaafar Jackson."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with producer Graham King; director Antoine Fuqua; stars Juliano Krue Valdi, Nia Long, Colman Domingo, and Jaafar Jackson.",
+  "trailerYoutubeId": "3zOLzsbOleM",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-background.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/michael-logo.png",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 1
+ },
+ {
   "slug": "short-film-showcase-4",
   "title": "Short Film Showcase",
   "series": "Academy Award-Contender Series",
@@ -60,19 +90,21 @@
   "endsAt": "2027-01-15T23:59:00-08:00",
   "venue": null,
   "about": [
+   "Apart: In apartheid South Africa, a forbidden friendship between two boys is tested by a life-saving act that forces them to confront the hate dividing their world. Followed by a conversation with writer, director Pola Maneli. Apart has been Academy Award shortlisted.",
+   "The Dragon Letter: In a remote boarding school in Ladakh, nestled in the Indian Himalayas, ten-year-old Skarma has just two days to write a letter in English to Maria, the woman in Barcelona who sponsors his education. While the older students confidently copy identical letters, complete with matching dragon drawings, shy Skarma struggles to find the right words. When no one agrees to share the template with him, a seemingly simple assignment becomes an overwhelming challenge. With the principal’s deadline approaching and the threat of punishment looming, Skarma must find his own way to complete the letter. Thousands of kilometers away, in Barcelona, his imperfect letter carries something no perfectly copied letter ever could. Followed by a conversation with writer, director Stanzin Jigmet. The Dragon Letter has been Academy Award shortlisted.",
+   "Getar Hero: A lone cowboy arrives at a crowded train platform in Bombay only to find his guitar and wallet gone. With his livelihood in jeopardy, he navigates the neon streets of a maximum city that waits for no one, bargaining, scrambling, and trading away even his dignity. Chance encounters reveal the stakes behind his journey, coming to a head with an electrifying performance that could decide it all. Followed by a conversation with director, writer Teddy Stern and producer, writer Sneha Mehta. Getar Hero has been Academy Award shortlisted.",
+   "Listen: As his mother slips away into dementia, an Alaskan sound recordist listens for what remains. Followed by a conversation with director Taliesin Black-Brown and film subject Hank Lentfer. Listen has been Academy Award shortlisted.",
+   "The Tuners: In the shadows of one of the world’s most prestigious piano contests, the piano tuners are battling through their own competition. Followed by a conversation with director Paweł Chorzępa and producer Joanna Chorzępa. The Tuners has been Academy Award shortlisted.",
+   "Living with a Visionary: After 50 years of marriage, John must care for his wife while learning to live alongside her vivid hallucinations. Followed by a conversation with director, writer, animator, producer Stephen P. Neary and producer Mireia Vilanova. Living with a Visionary has been Academy Award shortlisted.",
    "Serenity: Zoey, a funeral home employee, must put her own personal struggles aside to help Katherine, a grieving woman who just lost her daughter. Followed by a conversation with director, writer, producer Frank Tremblay; producer David-Alexandre Coiteux; and executive producer Barry Sonnenfeld.",
    "The View: In 1980s Sweden, an immigrant boy drifts through 8-bit glow, dreams of possibility, and a secret friendship as he searches for identity and love. A winding journey through belonging, pressure, and the fragile places where acceptance lives. Followed by a conversation with writer, director, producer Alli Sadegiani.",
    "Epic Yarn: Pushed too far by two spoiled children, a gentle lamb finally stands up for herself, launching an unexpected adventure filled with danger, hard lessons, and the true meaning of forgiveness. Followed by a conversation with director Andrew Gordon and producer Cappy McGarr.",
    "Boomerang Atomic: In 1960, in the heart of the Sahara Desert, France detonated its first atomic bomb in Reggane (Algeria), forever altering the land and its people. To this day, populations and the environment continue to suffer the consequences in total silence. Followed by a conversation with director Rachid Bouchareb.",
    "Stalin Boys: Four middle school boys in a Texas border town have developed an unusual obsession: Joseph Stalin. As the boys write and rehearse their play about Stalin for the Texas State History Fair, they are forced to confront their own relationship with power and control. Followed by a conversation with co-directors Ora DeKornfeld and Bianca Giaever.",
-   "Living with a Visionary: After 50 years of marriage, John must care for his wife while learning to live alongside her vivid hallucinations. Followed by a conversation with director, writer, animator, producer Stephen P. Neary and producer Mireia Vilanova.",
    "La Retaguardia (The Ones Who Stay): Four young Cuban artists choose to stay in Cuba amid the country’s largest migration crisis. LA RETAGUARDIA (THE ONES WHO STAY) offers an intimate portrait of those who stay behind, watch their loved ones leave, and continue shaping the identity of a generation they fear is fading away. Followed by a conversation with co-director, director of photography, co-editor Olivier Côté; producer, co-director Jean-François Bouchard.",
    "Son: A mother sees her homeless son’s graffiti tags wherever she goes. She interprets his tags as signals to her and wants to respond. She starts writing “SON” under his tags. One day, she suddenly gets a reply. Under “SON” it now says, “Hello, mom.” Followed by a conversation with director Leona Cauklija.",
-   "Listen: As his mother slips away into dementia, an Alaskan sound recordist listens for what remains. Followed by a conversation with director Taliesin Black-Brown and film subject Hank Lentfer.",
-   "The Tuners: In the shadows of one of the world’s most prestigious piano contests, the piano tuners are battling through their own competition. Followed by a conversation with director Paweł Chorzępa and producer Joanna Chorzępa.",
    "The Revolution Against Death: Joshua Oppenheimer documents Americans who believe death can be defeated through supplements, conferences, and questionable medical practices. His stark cinematography reveals how technology becomes a deceptive promise for the vulnerable. Followed by a conversation with director Joshua Oppenheimer and actor Jeff Bridges.",
    "Fire Lily: On a tense night, amid global pandemic, riots and wildfires, Black dancer LeRoi is wrongfully detained by Officer Paulie. Their collision becomes a threshold and, as asphalt turns into ancestral ash, poetry and dance swirl into a vision: a glimpse of shared humanity. Followed by a conversation with writer, director Phil Dunn.",
-   "Getar Hero: A lone cowboy arrives at a crowded train platform in Bombay only to find his guitar and wallet gone. With his livelihood in jeopardy, he navigates the neon streets of a maximum city that waits for no one, bargaining, scrambling, and trading away even his dignity. Chance encounters reveal the stakes behind his journey, coming to a head with an electrifying performance that could decide it all. Followed by a conversation with director, writer Teddy Stern and producer, writer Sneha Mehta.",
    "Mon Taxi: This 8-minute contender for Best Documentary Short began as a way for Moroccan filmmaker Meriem Sakrouhi to keep talking to her dad. She never imagined sharing it. For years, she called him every day, and after he died, she still wanted to call him. So one day, she did. The voicemails she left him became Mon Taxi. Charlie Tyrell (My Dead Dad’s Porno Tapes, The AI Doc: Or How I Became an Apocaloptimist) has come on board as Executive Producer. Followed by a conversation with director, producer, editor Meriem Sakrouhi.",
    "A Wolf in the Suburbs: Welcome to Mississauga, Ontario, where lawns are clipped, neighbors are watchful and no blade of grass dares misbehave. Except at Wolf Ruck’s place. His lawn grows wild, and so does the trouble. Followed by a conversation with writer, director Amélie Hardy and film subject Wolf Ruck.",
    "Something Pointless: When an elderly man’s creative endeavour is spotted by a troubled young boy, what starts off as wordless curiosity draws him closer and he begins to understand how even the most seemingly pointless acts can leave behind something lasting. Followed by a conversation with director Asa Bailey, and producer, co-screenwriter David Cormican."
@@ -89,36 +121,27 @@
   "titleArt": null,
   "atCapacity": false,
   "conversationId": null,
-  "maxSeats": 1
- },
- {
-  "slug": "project-hail-mary",
-  "title": "Project Hail Mary",
-  "series": "Academy Award-Contender Series",
-  "kind": "in-person",
-  "startsAt": "2026-12-07T19:00:00-08:00",
-  "endsAt": null,
-  "venue": {
-   "name": "Culver Theater",
-   "address": "9500 Culver Blvd, Culver City, CA 90232"
-  },
-  "about": [
-   "Science teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.",
-   "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller."
-  ],
-  "conversationLine": "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller.",
-  "trailerYoutubeId": "Q2UjkMU_ZWQ",
-  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-cover.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-poster-in-person.jpg",
-  "posterRatio": 0.677,
-  "partner": {
-   "name": "LACMA",
-   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
-  },
-  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-white-logo.webp",
-  "atCapacity": false,
-  "conversationId": null,
-  "maxSeats": 2
+  "maxSeats": 1,
+  "shortPosters": {
+   "Apart": "https://viewslipstream.com/wp-content/uploads/2026/12/apart-poster.jpg",
+   "The Dragon Letter": "https://viewslipstream.com/wp-content/uploads/2026/12/the-dragon-letter-poster.jpg",
+   "Getar Hero": "https://viewslipstream.com/wp-content/uploads/2026/12/geater-hero-poster.jpg",
+   "Listen": "https://viewslipstream.com/wp-content/uploads/2026/11/listen-poster-692x1024.jpg",
+   "The Tuners": "https://viewslipstream.com/wp-content/uploads/2026/11/tun-692x1024.jpg",
+   "Living with a Visionary": "https://viewslipstream.com/wp-content/uploads/2026/11/living-with-the-visionary-poster-692x1024.jpg",
+   "Serenity": "https://viewslipstream.com/wp-content/uploads/2026/11/Serenity-Poster-2026-692x1024.jpg",
+   "The View": "https://viewslipstream.com/wp-content/uploads/2026/11/the-view-poster-new.jpg",
+   "Epic Yarn": "https://viewslipstream.com/wp-content/uploads/2026/12/epic-yarn-poster-692x10624-1.jpg",
+   "Boomerang Atomic": "https://viewslipstream.com/wp-content/uploads/2026/11/boomerang-atomic-poster-692x1024.jpg",
+   "Stalin Boys": "https://viewslipstream.com/wp-content/uploads/2026/11/sta-692x1024.jpg",
+   "La Retaguardia (The Ones Who Stay)": "https://viewslipstream.com/wp-content/uploads/2026/11/the-ones-who-stay-poster-1.jpg",
+   "Son": "https://viewslipstream.com/wp-content/uploads/2026/11/55-692x1024.jpg",
+   "The Revolution Against Death": "https://viewslipstream.com/wp-content/uploads/2026/12/trad-poster.jpg",
+   "Fire Lily": "https://viewslipstream.com/wp-content/uploads/2026/12/fire-lily-poster.jpg",
+   "Mon Taxi": "https://viewslipstream.com/wp-content/uploads/2026/12/mon-taxi-poster.jpg",
+   "A Wolf in the Suburbs": "https://viewslipstream.com/wp-content/uploads/2026/12/awits-poster.jpg",
+   "Something Pointless": "https://viewslipstream.com/wp-content/uploads/2026/12/something-pointless-poster.jpg"
+  }
  },
  {
   "slug": "once-upon-a-time-in-harlem",
@@ -172,6 +195,122 @@
    "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
   },
   "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/11/Being_Huemann_Title-scaled.png",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
+  "slug": "a-fox-under-a-pink-moon",
+  "title": "A Fox Under a Pink Moon",
+  "series": "Academy Award-Contender Series",
+  "kind": "streaming",
+  "startsAt": "2026-11-05T19:00:00-08:00",
+  "endsAt": "2026-11-11T23:59:00-08:00",
+  "venue": null,
+  "about": [
+   "At just 16, Afghan sculptor and illustrator Soraya is a strong-willed artist desperately trying to find her way out of Iran to join her mother in Austria. Over five years, Soraya documents her life—including chilling escape attempts, moments with her violent husband, and political news from Afghanistan—entirely on her phone. Interwoven with this self-shot footage are mesmerizing scenes of her stunning drawings and surreal sculptures made from materials found along her routes. For Soraya, art is a vital survival mechanism: she pours all her worries, joys, and fears into the recurring figures of a loyal fox, a pink moon, and a clown who never laughs, determined to shape a future beyond her harsh present.",
+   "The screening will be followed by a conversation with co-directors Mehrdad Oskouei and Soraya Akhlaghi."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with co-directors Mehrdad Oskouei and Soraya Akhlaghi.",
+  "trailerYoutubeId": "WoJX5YfMazA",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/10/csm_A_fox_under_a_pink_moon-_518c2f01b3.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/a-fox-under-pink-moon-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/10/A-fox-under-a-pink-moon_TT1.webp",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 1
+ },
+ {
+  "slug": "project-hail-mary",
+  "title": "Project Hail Mary",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2026-12-07T19:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "Culver Theater",
+   "address": "9500 Culver Blvd, Culver City, CA 90232"
+  },
+  "about": [
+   "Science teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.",
+   "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller.",
+  "trailerYoutubeId": "Q2UjkMU_ZWQ",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-cover.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-poster-in-person.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-white-logo.webp",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
+  "slug": "bitter-christmas",
+  "title": "Bitter Christmas",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2026-11-10T19:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "The Culver Theater",
+   "address": "9500 Culver Blvd, Culver City, CA 90232"
+  },
+  "about": [
+   "Bitter Christmas tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl's alter ego, who, like him, resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can't help but also look at the people who make up his most intimate universe: his partner and his assistant.",
+   "The film narrates the close relationship between reality and fiction, between inspiration and life, exploring the limits of autofiction and stories within stories.",
+   "Bitter Christmas will be in select theaters on November 13."
+  ],
+  "conversationLine": null,
+  "trailerYoutubeId": "YTe1-7MVTmg",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/BitterChritsmas-cover.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/bitter-christmas-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": null,
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
+  "slug": "elsinore",
+  "title": "Elsinore",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2026-11-18T19:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "AMC The Grove 14",
+   "address": "189 The Grove Dr, Los Angeles, CA 90036"
+  },
+  "about": [
+   "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
+   "Elsinore stars Andrew Scott, Olivia Colman, Billie Piper and Johnny Flynn, and is directed by Simon Stone.",
+   "In theaters November 20.",
+   "Parking: the theater offers validated discount parking in The Grove parking garage. Parking in the Farmers Market is not discounted."
+  ],
+  "conversationLine": null,
+  "trailerYoutubeId": "SzopCeFAWF0",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/elsinore-E_03144_R-_rgb-scaled.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/elsinore-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": null,
   "atCapacity": false,
   "conversationId": null,
   "maxSeats": 2
@@ -234,93 +373,6 @@
   "atCapacity": false,
   "conversationId": null,
   "maxSeats": 2
- },
- {
-  "slug": "elsinore",
-  "title": "Elsinore",
-  "series": "Academy Award-Contender Series",
-  "kind": "in-person",
-  "startsAt": "2026-11-18T19:00:00-08:00",
-  "endsAt": null,
-  "venue": {
-   "name": "AMC The Grove 14",
-   "address": "189 The Grove Dr, Los Angeles, CA 90036"
-  },
-  "about": [
-   "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
-   "Elsinore stars Andrew Scott, Olivia Colman, Billie Piper and Johnny Flynn, and is directed by Simon Stone.",
-   "In theaters November 20.",
-   "Parking: the theater offers validated discount parking in The Grove parking garage. Parking in the Farmers Market is not discounted."
-  ],
-  "conversationLine": null,
-  "trailerYoutubeId": "SzopCeFAWF0",
-  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/elsinore-E_03144_R-_rgb-scaled.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/elsinore-poster.jpg",
-  "posterRatio": 0.677,
-  "partner": {
-   "name": "LACMA",
-   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
-  },
-  "titleArt": null,
-  "atCapacity": false,
-  "conversationId": null,
-  "maxSeats": 2
- },
- {
-  "slug": "bitter-christmas",
-  "title": "Bitter Christmas",
-  "series": "Academy Award-Contender Series",
-  "kind": "in-person",
-  "startsAt": "2026-11-10T19:00:00-08:00",
-  "endsAt": null,
-  "venue": {
-   "name": "The Culver Theater",
-   "address": "9500 Culver Blvd, Culver City, CA 90232"
-  },
-  "about": [
-   "Bitter Christmas tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl's alter ego, who, like him, resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can't help but also look at the people who make up his most intimate universe: his partner and his assistant.",
-   "The film narrates the close relationship between reality and fiction, between inspiration and life, exploring the limits of autofiction and stories within stories.",
-   "Bitter Christmas will be in select theaters on November 13."
-  ],
-  "conversationLine": null,
-  "trailerYoutubeId": "YTe1-7MVTmg",
-  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/11/BitterChritsmas-cover.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/bitter-christmas-poster.jpg",
-  "posterRatio": 0.677,
-  "partner": {
-   "name": "LACMA",
-   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
-  },
-  "titleArt": null,
-  "atCapacity": false,
-  "conversationId": null,
-  "maxSeats": 2
- },
- {
-  "slug": "a-fox-under-a-pink-moon",
-  "title": "A Fox Under a Pink Moon",
-  "series": "Academy Award-Contender Series",
-  "kind": "streaming",
-  "startsAt": "2026-11-05T19:00:00-08:00",
-  "endsAt": "2026-11-11T23:59:00-08:00",
-  "venue": null,
-  "about": [
-   "At just 16, Afghan sculptor and illustrator Soraya is a strong-willed artist desperately trying to find her way out of Iran to join her mother in Austria. Over five years, Soraya documents her life—including chilling escape attempts, moments with her violent husband, and political news from Afghanistan—entirely on her phone. Interwoven with this self-shot footage are mesmerizing scenes of her stunning drawings and surreal sculptures made from materials found along her routes. For Soraya, art is a vital survival mechanism: she pours all her worries, joys, and fears into the recurring figures of a loyal fox, a pink moon, and a clown who never laughs, determined to shape a future beyond her harsh present.",
-   "The screening will be followed by a conversation with co-directors Mehrdad Oskouei and Soraya Akhlaghi."
-  ],
-  "conversationLine": "The screening will be followed by a conversation with co-directors Mehrdad Oskouei and Soraya Akhlaghi.",
-  "trailerYoutubeId": "WoJX5YfMazA",
-  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/10/csm_A_fox_under_a_pink_moon-_518c2f01b3.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/11/a-fox-under-pink-moon-poster.jpg",
-  "posterRatio": 0.677,
-  "partner": {
-   "name": "LACMA",
-   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
-  },
-  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/10/A-fox-under-a-pink-moon_TT1.webp",
-  "atCapacity": false,
-  "conversationId": null,
-  "maxSeats": 1
  },
  {
   "slug": "the-only-living-pickpocket-in-new-york",

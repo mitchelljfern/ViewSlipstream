@@ -25,6 +25,8 @@ export interface Show {
   posterRatio: number;
   partner: { name: string; logo: string } | null;
   titleArt: string | null;
+  /** Short film programs: poster image by film title. Each "Title: text" About line with a match gets its own card. */
+  shortPosters?: Record<string, string>;
   atCapacity: boolean;
   conversationId: string | null;
   maxSeats: number;
