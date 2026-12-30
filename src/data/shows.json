@@ -1,5 +1,34 @@
 [
  {
+  "slug": "fjord",
+  "title": "Fjord",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2027-01-06T19:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "AMC Century City 15",
+   "address": "10250 Santa Monica Blvd, Los Angeles, CA 90067"
+  },
+  "about": [
+   "From two-time Palme d’Or winner Cristian Mungiu, a Norwegian woman and her devout Romanian husband relocate with their five children to a remote, close-knit, coastal town. Their teenage children form a fast bond with a neighboring family as unease begins to simmer around their rigid beliefs. When allegations of abuse emerge, they are forced to confront a system of judgment that blurs the line between concern and prejudice.",
+   "The screening will be followed by a conversation with star Renate Reinsve."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with star Renate Reinsve.",
+  "trailerYoutubeId": "frg59VOungA",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/Chang-Fjord.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/fjord-poster.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/FJORD_TT-1.png",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
   "slug": "dune-part-three",
   "title": "Dune: Part Three",
   "series": "Academy Award-Contender Series",
@@ -28,32 +57,6 @@
   "atCapacity": false,
   "conversationId": null,
   "maxSeats": 2
- },
- {
-  "slug": "project-hail-mary-virtual",
-  "title": "Project Hail Mary: Virtual Screening",
-  "series": "Academy Award-Contender Series",
-  "kind": "streaming",
-  "startsAt": "2026-12-15T19:00:00-08:00",
-  "endsAt": "2026-12-21T23:59:00-08:00",
-  "venue": null,
-  "about": [
-   "Science teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.",
-   "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller."
-  ],
-  "conversationLine": "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller.",
-  "trailerYoutubeId": "Q2UjkMU_ZWQ",
-  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-cover.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-poster-virtual.jpg",
-  "posterRatio": 0.677,
-  "partner": {
-   "name": "LACMA",
-   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
-  },
-  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-white-logo.webp",
-  "atCapacity": false,
-  "conversationId": null,
-  "maxSeats": 1
  },
  {
   "slug": "michael",
@@ -90,6 +93,8 @@
   "endsAt": "2027-01-15T23:59:00-08:00",
   "venue": null,
   "about": [
+   "Callback: Max arrives home from a long day at work to find out that his boyfriend, Will, has booked a callback for a major role. Max is unable to hide his jealousy of Will’s success, especially because Will doesn’t have to work. The couple end up hiring their teenage neighbor to judge them in an acting competition. It goes about as well as you’d expect. Followed by a conversation with writer/director Matthew Puccini. Callback has been Academy Award shortlisted.",
+   "Free Joan Little: Free Joan Little tells the story of Joan Little, the first woman in U.S. history acquitted for using deadly force to resist sexual assault. Her landmark 1975 trial drew international attention and sparked conversations about sexual violence, racial justice, and prisoners’ rights. Followed by a conversation with director Yoruba Richen, producers Christalyn Hampton and Bonnie Bertram. Free Joan Little has been Academy Award shortlisted.",
    "Apart: In apartheid South Africa, a forbidden friendship between two boys is tested by a life-saving act that forces them to confront the hate dividing their world. Followed by a conversation with writer, director Pola Maneli. Apart has been Academy Award shortlisted.",
    "The Dragon Letter: In a remote boarding school in Ladakh, nestled in the Indian Himalayas, ten-year-old Skarma has just two days to write a letter in English to Maria, the woman in Barcelona who sponsors his education. While the older students confidently copy identical letters, complete with matching dragon drawings, shy Skarma struggles to find the right words. When no one agrees to share the template with him, a seemingly simple assignment becomes an overwhelming challenge. With the principal’s deadline approaching and the threat of punishment looming, Skarma must find his own way to complete the letter. Thousands of kilometers away, in Barcelona, his imperfect letter carries something no perfectly copied letter ever could. Followed by a conversation with writer, director Stanzin Jigmet. The Dragon Letter has been Academy Award shortlisted.",
    "Getar Hero: A lone cowboy arrives at a crowded train platform in Bombay only to find his guitar and wallet gone. With his livelihood in jeopardy, he navigates the neon streets of a maximum city that waits for no one, bargaining, scrambling, and trading away even his dignity. Chance encounters reveal the stakes behind his journey, coming to a head with an electrifying performance that could decide it all. Followed by a conversation with director, writer Teddy Stern and producer, writer Sneha Mehta. Getar Hero has been Academy Award shortlisted.",
@@ -123,6 +128,8 @@
   "conversationId": null,
   "maxSeats": 1,
   "shortPosters": {
+   "Callback": "https://viewslipstream.com/wp-content/uploads/2026/12/callback-poster.jpg",
+   "Free Joan Little": "https://viewslipstream.com/wp-content/uploads/2026/12/free-joan-little-poster.jpg",
    "Apart": "https://viewslipstream.com/wp-content/uploads/2026/12/apart-poster.jpg",
    "The Dragon Letter": "https://viewslipstream.com/wp-content/uploads/2026/12/the-dragon-letter-poster.jpg",
    "Getar Hero": "https://viewslipstream.com/wp-content/uploads/2026/12/geater-hero-poster.jpg",
@@ -226,35 +233,6 @@
   "maxSeats": 1
  },
  {
-  "slug": "project-hail-mary",
-  "title": "Project Hail Mary",
-  "series": "Academy Award-Contender Series",
-  "kind": "in-person",
-  "startsAt": "2026-12-07T19:00:00-08:00",
-  "endsAt": null,
-  "venue": {
-   "name": "Culver Theater",
-   "address": "9500 Culver Blvd, Culver City, CA 90232"
-  },
-  "about": [
-   "Science teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.",
-   "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller."
-  ],
-  "conversationLine": "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller.",
-  "trailerYoutubeId": "Q2UjkMU_ZWQ",
-  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-cover.jpg",
-  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-poster-in-person.jpg",
-  "posterRatio": 0.677,
-  "partner": {
-   "name": "LACMA",
-   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
-  },
-  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-white-logo.webp",
-  "atCapacity": false,
-  "conversationId": null,
-  "maxSeats": 2
- },
- {
   "slug": "bitter-christmas",
   "title": "Bitter Christmas",
   "series": "Academy Award-Contender Series",
@@ -280,6 +258,61 @@
    "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
   },
   "titleArt": null,
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 2
+ },
+ {
+  "slug": "project-hail-mary-virtual",
+  "title": "Project Hail Mary: Virtual Screening",
+  "series": "Academy Award-Contender Series",
+  "kind": "streaming",
+  "startsAt": "2026-12-15T19:00:00-08:00",
+  "endsAt": "2026-12-21T23:59:00-08:00",
+  "venue": null,
+  "about": [
+   "Science teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.",
+   "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller.",
+  "trailerYoutubeId": "Q2UjkMU_ZWQ",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-cover.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-poster-virtual.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-white-logo.webp",
+  "atCapacity": false,
+  "conversationId": null,
+  "maxSeats": 1
+ },
+ {
+  "slug": "project-hail-mary",
+  "title": "Project Hail Mary",
+  "series": "Academy Award-Contender Series",
+  "kind": "in-person",
+  "startsAt": "2026-12-07T19:00:00-08:00",
+  "endsAt": null,
+  "venue": {
+   "name": "Culver Theater",
+   "address": "9500 Culver Blvd, Culver City, CA 90232"
+  },
+  "about": [
+   "Science teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.",
+   "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller."
+  ],
+  "conversationLine": "The screening will be followed by a conversation with directors, producers Phil Lord and Christopher Miller.",
+  "trailerYoutubeId": "Q2UjkMU_ZWQ",
+  "heroImage": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-cover.jpg",
+  "poster": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-poster-in-person.jpg",
+  "posterRatio": 0.677,
+  "partner": {
+   "name": "LACMA",
+   "logo": "https://viewslipstream.com/wp-content/uploads/2021/12/lacma-logo.png"
+  },
+  "titleArt": "https://viewslipstream.com/wp-content/uploads/2026/12/project-hail-mary-white-logo.webp",
   "atCapacity": false,
   "conversationId": null,
   "maxSeats": 2
